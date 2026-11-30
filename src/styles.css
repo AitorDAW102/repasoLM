@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+    z-index: 0;
+}
+
+body{
+    background-image: url(img/oceano.jpg);
+    background-size: cover;
+}
+
+nav{
+    display: flex;
+    background-color: #caf4ff;
+    justify-content: center;
+}
+
+nav a {
+    background: #0e8bff;
+    color: white;      
+    padding: 20px;
+    margin-left: 10px;
+}
+
+.Contenido {
+    display: flex;
+    width: 100%;
+}
+
+aside.izq{
+    flex:20%;
+    display:flex;
+    margin-bottom: 25px;
+    width: 100%;
+    flex-direction: column; 
+    align-items: stretch;
+    justify-content: center
+}
+
+aside.izq ul {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+aside.izq ul li a{
+    display: block;
+    background-color: rgb(44, 120, 156);
+    margin-top: 10px;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+}
+
+.links a:hover {
+    background: rgb(212, 173, 123);
+}
+
+.links a:active {
+    background: rgb(8, 67, 77);
+}
+
+main{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex:60%;
+}
+
+main article {
+    padding: 4px
+}
+
+main article h1 {
+    text-align: center;
+}
+
+main article p {
+    z-index: 0;
+}
+
+main article img {
+    position: relative;
+    z-index: 1;
+}
+
+main article img:hover {
+    transform: translate(20px, 20px);
+    z-index: -1;
+}
+
+aside.der{
+    margin: 5px;
+    flex:20%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center
+}
+
+aside.der ul{
+    list-style: none;
+}
+
+aside.der ul li a{
+    display: block;
+    background-color: rgb(202, 147, 45);
+    margin-top: 10px;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+}
+
+.botones a:hover {
+    background: rgb(106, 198, 201);
+}
+
+.botones a:active {
+    background-color: rgb(7, 59, 68);
+}
+
+#iconos{
+    justify-content: center;
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    width: 45%;        
+    margin-left: 28%;
+    margin-top: 10px;
+}
+
+footer{
+    position: fixed;
+    background-color: rgb(202, 149, 50);
+    text-align: center;
+    bottom: 0;
+    width: 100%;
+    padding: 30px;
+}
+
+#chat {
+    position: fixed;
+    right: 30px;
+    bottom: 0;
+    background: rgb(2, 202, 135);
+    padding: 10px 20px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+@media screen and (max-width: 720px) {
+    .Contenido {
+        flex-direction: column;
+    }
+    nav a {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+@media screen and (min-width: 721px) and (max-width: 1000px) {
+    .Contenido {
+        flex-wrap: wrap;
+    }
+    .Contenido > main {
+        flex: 100%;
+    }
+}
