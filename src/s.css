@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aquamarine;
+}
+
+.Contenido {
+    display: flex;
+    flex-direction: row; /* Coloca los elementos en fila (uno al lado del otro) */
+    width: 100%;
+    min-height: 100vh; /* Opcional: para que ocupen todo el alto de la pantalla */
+    gap: 25px; /* Espacio entre columnas (sustituye al margin-bottom) */
+}
+
+aside.izq {
+    background-color: gold;
+    flex: 20%;
+}
+
+main {
+    background-color: rgb(255, 0, 0);
+    flex: 60%;
+}
+
+aside.der {
+    background-color: blue;
+    flex: 20%;
+}
